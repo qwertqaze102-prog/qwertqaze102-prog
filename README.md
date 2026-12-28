@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://qwertqaze102-prog.github.io"><img src="https://img.shields.io/badge/Site-qwertqaze102--prog.github.io-0f172a?style=flat-square&logo=githubpages&logoColor=10b981" alt="Portfolio Site"/></a>
   <a href="mailto:vavdonin.84@mail.ru"><img src="https://img.shields.io/badge/Email-vavdonin.84%40mail.ru-0f172a?style=flat-square&logo=maildotru&logoColor=38bdf8" alt="Email"/></a>
   <a href="https://github.com/qwertqaze102-prog/devops-portfolio-hub"><img src="https://img.shields.io/badge/Portfolio-devops--portfolio--hub-0f172a?style=flat-square&logo=github&logoColor=white" alt="Portfolio Hub"/></a>
   <img src="https://img.shields.io/badge/Focus-DevOps%20%7C%20SRE%20%7C%20Platform-10b981?style=flat-square" alt="Focus"/>
