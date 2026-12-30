@@ -2,7 +2,7 @@
 
 DevOps & SRE engineer. I work with Linux, Terraform, Ansible, Kubernetes, CI/CD, and Prometheus/Grafana.
 
-Site: [qwertqaze102-prog.github.io](https://qwertqaze102-prog.github.io) · Telegram: [@valentin_06](https://t.me/valentin_06) · Email: [vavdonin.84@mail.ru](mailto:vavdonin.84@mail.ru)
+Site: [qwertqaze102-prog.github.io](https://qwertqaze102-prog.github.io) · Telegram: [@valentin_06](https://t.me/valentin_06) · Email: [vavdonin.84@mail.ru](mailto:vavdonin.84@mail.ru) / [valentinavdonin531@gmail.com](mailto:valentinavdonin531@gmail.com)
 
 ---
 
